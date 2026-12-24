@@ -1,15 +1,15 @@
 <!-- Created by 11Hopem -->
-# Social Studio — Multi-Brand Social Media & Content Engineering Platform
+# 11Posts — Multi-Brand Social Media & Content Engineering Platform
 
 <p align="center">
-  <img src="assets/images/logo.svg" alt="Social Studio Logo" width="140" height="140" />
+  <img src="assets/images/logo.svg" alt="11Posts Logo" width="140" height="140" />
 </p>
 
 ---
 
 ## 1. Overview & Vision
 
-**Social Studio** is an all-in-one operational cockpit and AI-assisted content engine built for social media managers, marketing agencies, and digital creators. It streamlines multi-brand publishing, psychological viral hook engineering, Instagram 9-grid previews, and frictionless client review workflows via WhatsApp.
+**11Posts** is an all-in-one operational cockpit and AI-assisted content engine built for social media managers, marketing agencies, and digital creators. It streamlines multi-brand publishing, psychological viral hook engineering, Instagram 9-grid previews, and frictionless client review workflows via WhatsApp.
 
 ---
 
