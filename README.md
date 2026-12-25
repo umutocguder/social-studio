@@ -61,6 +61,7 @@ npm start
 - **Live Web Application:** [https://social-studio.11hopem.com](https://social-studio.11hopem.com)
 - **GitHub Repository:** [https://github.com/umutocguder/social-studio](https://github.com/umutocguder/social-studio)
 
-Created by **[11Hopem](https://11hopem.com)**  
+<a href="https://11hopem.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/11hopem-on-dark.svg"><img src="assets/11hopem-on-light.svg" alt="Created by 11Hopem" width="194"></picture></a>
+
 Copyright (c) 2026 11Hopem. All rights reserved.  
 Licensed under 11Hopem Proprietary License.
